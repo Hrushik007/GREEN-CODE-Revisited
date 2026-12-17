@@ -1,0 +1,91 @@
+| config | java_xglue | java_csn | javascript_csn | go_csn | python_csn | php_csn | ruby_csn |
+|---|---|---|---|---|---|---|---|
+| anc_conf90 | 0.251 (40%) | 0.062 (20%) | 0.199 (27%) | 0.144 (15%) | 0.199 (25%) | 0.169 (25%) | 0.181 (21%) |
+| anc_ctrl80 | 0.242 (48%) | 0.055 (32%) | 0.177 (38%) | 0.126 (29%) | 0.166 (35%) | 0.142 (37%) | 0.158 (31%) |
+| anc_ctrl90 | 0.295 (38%) | 0.060 (21%) | 0.215 (25%) | 0.151 (15%) | 0.209 (23%) | 0.187 (25%) | 0.184 (19%) |
+| anc_ctrlmatch | 0.144 (80%) | 0.054 (77%) | 0.052 (77%) | 0.028 (73%) | 0.038 (74%) | 0.084 (77%) | 0.036 (74%) |
+| anc_full | 0.382 (0%) | 0.062 (0%) | 0.244 (-2%) | 0.165 (-9%) | 0.235 (-0%) | 0.211 (-0%) | 0.207 (-1%) |
+| anc_ppofeat | 0.260 (40%) | 0.063 (20%) | 0.201 (26%) | 0.149 (15%) | 0.198 (25%) | 0.174 (24%) | 0.182 (21%) |
+| base_full | 0.385 (2%) | 0.068 (5%) | 0.239 (0%) | 0.163 (-6%) | 0.227 (2%) | 0.217 (2%) | 0.201 (2%) |
+| lens_ctrl90 | 0.309 (29%) | 0.063 (16%) | 0.207 (21%) | 0.149 (11%) | 0.198 (20%) | 0.182 (20%) | 0.176 (19%) |
+| lite_ctrl90 | 0.284 (35%) | 0.148 (25%) | 0.159 (32%) | 0.105 (24%) | 0.129 (30%) | 0.156 (31%) | 0.116 (28%) |
+| lite_full | 0.332 (0%) | 0.143 (0%) | 0.173 (0%) | 0.109 (0%) | 0.141 (0%) | 0.166 (0%) | 0.128 (0%) |
+| lite_gc | 0.236 (79%) | 0.094 (86%) | 0.096 (74%) | 0.059 (76%) | 0.059 (79%) | 0.084 (79%) | 0.055 (80%) |
+
+RougeL (energy saving vs OPT-Java full). Paired tests:
+  anc_ctrl90 vs lite_gc|java_xglue              dRougeL=+0.0598 CI[+0.0459,+0.0741] p=0.0000 E-ratio=2.98
+  anc_ctrl90 vs lite_gc|java_csn                dRougeL=-0.0337 CI[-0.0419,-0.0255] p=0.0000 E-ratio=5.79
+  anc_ctrl90 vs lite_gc|javascript_csn          dRougeL=+0.1190 CI[+0.1071,+0.1314] p=0.0000 E-ratio=2.89
+  anc_ctrl90 vs lite_gc|go_csn                  dRougeL=+0.0928 CI[+0.0822,+0.1030] p=0.0000 E-ratio=3.58
+  anc_ctrl90 vs lite_gc|python_csn              dRougeL=+0.1502 CI[+0.1383,+0.1613] p=0.0000 E-ratio=3.57
+  anc_ctrl90 vs lite_gc|php_csn                 dRougeL=+0.1027 CI[+0.0907,+0.1146] p=0.0000 E-ratio=3.53
+  anc_ctrl90 vs lite_gc|ruby_csn                dRougeL=+0.1291 CI[+0.1193,+0.1395] p=0.0000 E-ratio=4.02
+  lens_ctrl90 vs lite_gc|java_xglue             dRougeL=+0.0742 CI[+0.0571,+0.0919] p=0.0000 E-ratio=3.42
+  lens_ctrl90 vs lite_gc|java_csn               dRougeL=-0.0307 CI[-0.0394,-0.0217] p=0.0000 E-ratio=6.15
+  lens_ctrl90 vs lite_gc|javascript_csn         dRougeL=+0.1117 CI[+0.0996,+0.1246] p=0.0000 E-ratio=3.05
+  lens_ctrl90 vs lite_gc|go_csn                 dRougeL=+0.0908 CI[+0.0801,+0.1021] p=0.0000 E-ratio=3.75
+  lens_ctrl90 vs lite_gc|python_csn             dRougeL=+0.1385 CI[+0.1270,+0.1494] p=0.0000 E-ratio=3.72
+  lens_ctrl90 vs lite_gc|php_csn                dRougeL=+0.0978 CI[+0.0856,+0.1100] p=0.0000 E-ratio=3.76
+  lens_ctrl90 vs lite_gc|ruby_csn               dRougeL=+0.1207 CI[+0.1110,+0.1307] p=0.0000 E-ratio=4.05
+  lite_ctrl90 vs lite_gc|java_xglue             dRougeL=+0.0485 CI[+0.0363,+0.0612] p=0.0000 E-ratio=3.11
+  lite_ctrl90 vs lite_gc|java_csn               dRougeL=+0.0543 CI[+0.0470,+0.0614] p=0.0000 E-ratio=5.49
+  lite_ctrl90 vs lite_gc|javascript_csn         dRougeL=+0.0631 CI[+0.0532,+0.0739] p=0.0000 E-ratio=2.63
+  lite_ctrl90 vs lite_gc|go_csn                 dRougeL=+0.0465 CI[+0.0382,+0.0548] p=0.0000 E-ratio=3.24
+  lite_ctrl90 vs lite_gc|python_csn             dRougeL=+0.0694 CI[+0.0603,+0.0784] p=0.0000 E-ratio=3.24
+  lite_ctrl90 vs lite_gc|php_csn                dRougeL=+0.0711 CI[+0.0599,+0.0825] p=0.0000 E-ratio=3.22
+  lite_ctrl90 vs lite_gc|ruby_csn               dRougeL=+0.0609 CI[+0.0523,+0.0694] p=0.0000 E-ratio=3.61
+  anc_ctrl90 vs lite_full|java_xglue            dRougeL=-0.0363 CI[-0.0512,-0.0213] p=0.0000 E-ratio=0.62
+  anc_ctrl90 vs lite_full|java_csn              dRougeL=-0.0832 CI[-0.0916,-0.0746] p=0.0000 E-ratio=0.79
+  anc_ctrl90 vs lite_full|javascript_csn        dRougeL=+0.0418 CI[+0.0296,+0.0536] p=0.0000 E-ratio=0.75
+  anc_ctrl90 vs lite_full|go_csn                dRougeL=+0.0423 CI[+0.0314,+0.0529] p=0.0000 E-ratio=0.85
+  anc_ctrl90 vs lite_full|python_csn            dRougeL=+0.0681 CI[+0.0575,+0.0793] p=0.0000 E-ratio=0.77
+  anc_ctrl90 vs lite_full|php_csn               dRougeL=+0.0206 CI[+0.0084,+0.0322] p=0.0000 E-ratio=0.75
+  anc_ctrl90 vs lite_full|ruby_csn              dRougeL=+0.0563 CI[+0.0467,+0.0660] p=0.0000 E-ratio=0.81
+  lens_ctrl90 vs lite_full|java_xglue           dRougeL=-0.0220 CI[-0.0394,-0.0040] p=0.0180 E-ratio=0.71
+  lens_ctrl90 vs lite_full|java_csn             dRougeL=-0.0803 CI[-0.0890,-0.0717] p=0.0000 E-ratio=0.84
+  lens_ctrl90 vs lite_full|javascript_csn       dRougeL=+0.0345 CI[+0.0223,+0.0471] p=0.0000 E-ratio=0.79
+  lens_ctrl90 vs lite_full|go_csn               dRougeL=+0.0403 CI[+0.0293,+0.0515] p=0.0000 E-ratio=0.89
+  lens_ctrl90 vs lite_full|python_csn           dRougeL=+0.0564 CI[+0.0453,+0.0673] p=0.0000 E-ratio=0.80
+  lens_ctrl90 vs lite_full|php_csn              dRougeL=+0.0158 CI[+0.0047,+0.0276] p=0.0050 E-ratio=0.80
+  lens_ctrl90 vs lite_full|ruby_csn             dRougeL=+0.0479 CI[+0.0385,+0.0579] p=0.0000 E-ratio=0.81
+  anc_ctrl80 vs lite_gc|java_xglue              dRougeL=+0.0064 CI[-0.0074,+0.0204] p=0.3620 E-ratio=2.50
+  anc_ctrl80 vs lite_gc|java_csn                dRougeL=-0.0393 CI[-0.0480,-0.0308] p=0.0000 E-ratio=5.00
+  anc_ctrl80 vs lite_gc|javascript_csn          dRougeL=+0.0814 CI[+0.0698,+0.0922] p=0.0000 E-ratio=2.39
+  anc_ctrl80 vs lite_gc|go_csn                  dRougeL=+0.0675 CI[+0.0572,+0.0783] p=0.0000 E-ratio=3.01
+  anc_ctrl80 vs lite_gc|python_csn              dRougeL=+0.1075 CI[+0.0971,+0.1185] p=0.0000 E-ratio=3.04
+  anc_ctrl80 vs lite_gc|php_csn                 dRougeL=+0.0579 CI[+0.0466,+0.0686] p=0.0000 E-ratio=2.96
+  anc_ctrl80 vs lite_gc|ruby_csn                dRougeL=+0.1029 CI[+0.0930,+0.1126] p=0.0000 E-ratio=3.43
+  anc_ctrl90 vs lite_ctrl90|java_xglue          dRougeL=+0.0114 CI[-0.0036,+0.0267] p=0.1380 E-ratio=0.96
+  anc_ctrl90 vs lite_ctrl90|java_csn            dRougeL=-0.0880 CI[-0.0964,-0.0792] p=0.0000 E-ratio=1.05
+  anc_ctrl90 vs lite_ctrl90|javascript_csn      dRougeL=+0.0559 CI[+0.0435,+0.0678] p=0.0000 E-ratio=1.10
+  anc_ctrl90 vs lite_ctrl90|go_csn              dRougeL=+0.0463 CI[+0.0359,+0.0570] p=0.0000 E-ratio=1.11
+  anc_ctrl90 vs lite_ctrl90|python_csn          dRougeL=+0.0808 CI[+0.0698,+0.0914] p=0.0000 E-ratio=1.10
+  anc_ctrl90 vs lite_ctrl90|php_csn             dRougeL=+0.0315 CI[+0.0199,+0.0428] p=0.0000 E-ratio=1.10
+  anc_ctrl90 vs lite_ctrl90|ruby_csn            dRougeL=+0.0681 CI[+0.0591,+0.0780] p=0.0000 E-ratio=1.11
+  anc_ppofeat vs lite_gc|java_xglue             dRougeL=+0.0245 CI[+0.0103,+0.0381] p=0.0010 E-ratio=2.90
+  anc_ppofeat vs lite_gc|java_csn               dRougeL=-0.0303 CI[-0.0389,-0.0215] p=0.0000 E-ratio=5.92
+  anc_ppofeat vs lite_gc|javascript_csn         dRougeL=+0.1051 CI[+0.0934,+0.1169] p=0.0000 E-ratio=2.86
+  anc_ppofeat vs lite_gc|go_csn                 dRougeL=+0.0900 CI[+0.0801,+0.1001] p=0.0000 E-ratio=3.60
+  anc_ppofeat vs lite_gc|python_csn             dRougeL=+0.1395 CI[+0.1289,+0.1502] p=0.0000 E-ratio=3.47
+  anc_ppofeat vs lite_gc|php_csn                dRougeL=+0.0894 CI[+0.0782,+0.1016] p=0.0000 E-ratio=3.54
+  anc_ppofeat vs lite_gc|ruby_csn               dRougeL=+0.1268 CI[+0.1170,+0.1370] p=0.0000 E-ratio=3.95
+  anc_ctrl90 vs anc_conf90|java_xglue           dRougeL=+0.0441 CI[+0.0348,+0.0542] p=0.0000 E-ratio=1.03
+  anc_ctrl90 vs anc_conf90|java_csn             dRougeL=-0.0020 CI[-0.0055,+0.0016] p=0.2790 E-ratio=0.98
+  anc_ctrl90 vs anc_conf90|javascript_csn       dRougeL=+0.0159 CI[+0.0074,+0.0237] p=0.0000 E-ratio=1.02
+  anc_ctrl90 vs anc_conf90|go_csn               dRougeL=+0.0067 CI[-0.0008,+0.0142] p=0.0840 E-ratio=0.99
+  anc_ctrl90 vs anc_conf90|python_csn           dRougeL=+0.0101 CI[+0.0021,+0.0178] p=0.0060 E-ratio=1.03
+  anc_ctrl90 vs anc_conf90|php_csn              dRougeL=+0.0177 CI[+0.0089,+0.0261] p=0.0000 E-ratio=1.00
+  anc_ctrl90 vs anc_conf90|ruby_csn             dRougeL=+0.0037 CI[-0.0025,+0.0105] p=0.2720 E-ratio=1.02
+
+Macro averages:
+anc_conf90 {'java_csn': {'rougeL': 0.062, 'codebleu': 0.108, 'saving_vs_lite_full': 0.197, 'saving_vs_base_full': 0.156, 'rougeL_retained_vs_lite_full': 0.435, 'mean_layers': 24.349}, 'dev_js_go': {'rougeL': 0.172, 'codebleu': 0.144, 'saving_vs_lite_full': 0.207, 'saving_vs_base_full': 0.229, 'rougeL_retained_vs_lite_full': 1.24, 'mean_layers': 22.744}, 'heldout_py_php_rb': {'rougeL': 0.183, 'codebleu': 0.241, 'saving_vs_lite_full': 0.238, 'saving_vs_base_full': 0.22, 'rougeL_retained_vs_lite_full': 1.281, 'mean_layers': 22.874}}
+anc_ctrl80 {'java_csn': {'rougeL': 0.055, 'codebleu': 0.101, 'saving_vs_lite_full': 0.321, 'saving_vs_base_full': 0.286, 'rougeL_retained_vs_lite_full': 0.382, 'mean_layers': 20.386}, 'dev_js_go': {'rougeL': 0.152, 'codebleu': 0.117, 'saving_vs_lite_full': 0.335, 'saving_vs_base_full': 0.353, 'rougeL_retained_vs_lite_full': 1.092, 'mean_layers': 18.905}, 'heldout_py_php_rb': {'rougeL': 0.155, 'codebleu': 0.229, 'saving_vs_lite_full': 0.343, 'saving_vs_base_full': 0.328, 'rougeL_retained_vs_lite_full': 1.09, 'mean_layers': 19.519}}
+anc_ctrl90 {'java_csn': {'rougeL': 0.06, 'codebleu': 0.115, 'saving_vs_lite_full': 0.213, 'saving_vs_base_full': 0.173, 'rougeL_retained_vs_lite_full': 0.421, 'mean_layers': 23.664}, 'dev_js_go': {'rougeL': 0.183, 'codebleu': 0.154, 'saving_vs_lite_full': 0.202, 'saving_vs_base_full': 0.224, 'rougeL_retained_vs_lite_full': 1.318, 'mean_layers': 22.648}, 'heldout_py_php_rb': {'rougeL': 0.193, 'codebleu': 0.248, 'saving_vs_lite_full': 0.224, 'saving_vs_base_full': 0.206, 'rougeL_retained_vs_lite_full': 1.35, 'mean_layers': 22.999}}
+anc_ctrlmatch {'java_csn': {'rougeL': 0.054, 'codebleu': 0.049, 'saving_vs_lite_full': 0.768, 'saving_vs_base_full': 0.757, 'rougeL_retained_vs_lite_full': 0.379, 'mean_layers': 7.239}, 'dev_js_go': {'rougeL': 0.04, 'codebleu': 0.052, 'saving_vs_lite_full': 0.747, 'saving_vs_base_full': 0.754, 'rougeL_retained_vs_lite_full': 0.281, 'mean_layers': 7.336}, 'heldout_py_php_rb': {'rougeL': 0.053, 'codebleu': 0.197, 'saving_vs_lite_full': 0.753, 'saving_vs_base_full': 0.747, 'rougeL_retained_vs_lite_full': 0.353, 'mean_layers': 7.492}}
+anc_full {'java_csn': {'rougeL': 0.062, 'codebleu': 0.112, 'saving_vs_lite_full': 0.004, 'saving_vs_base_full': -0.047, 'rougeL_retained_vs_lite_full': 0.436, 'mean_layers': 32.0}, 'dev_js_go': {'rougeL': 0.204, 'codebleu': 0.187, 'saving_vs_lite_full': -0.055, 'saving_vs_base_full': -0.027, 'rougeL_retained_vs_lite_full': 1.463, 'mean_layers': 32.0}, 'heldout_py_php_rb': {'rougeL': 0.218, 'codebleu': 0.27, 'saving_vs_lite_full': -0.008, 'saving_vs_base_full': -0.031, 'rougeL_retained_vs_lite_full': 1.519, 'mean_layers': 32.0}}
+anc_ppofeat {'java_csn': {'rougeL': 0.063, 'codebleu': 0.108, 'saving_vs_lite_full': 0.196, 'saving_vs_base_full': 0.155, 'rougeL_retained_vs_lite_full': 0.443, 'mean_layers': 24.322}, 'dev_js_go': {'rougeL': 0.175, 'codebleu': 0.151, 'saving_vs_lite_full': 0.203, 'saving_vs_base_full': 0.225, 'rougeL_retained_vs_lite_full': 1.264, 'mean_layers': 22.725}, 'heldout_py_php_rb': {'rougeL': 0.185, 'codebleu': 0.24, 'saving_vs_lite_full': 0.236, 'saving_vs_base_full': 0.218, 'rougeL_retained_vs_lite_full': 1.292, 'mean_layers': 22.795}}
+base_full {'java_csn': {'rougeL': 0.068, 'codebleu': 0.101, 'saving_vs_lite_full': 0.049, 'saving_vs_base_full': 0.0, 'rougeL_retained_vs_lite_full': 0.478, 'mean_layers': 32.0}, 'dev_js_go': {'rougeL': 0.201, 'codebleu': 0.18, 'saving_vs_lite_full': -0.027, 'saving_vs_base_full': 0.0, 'rougeL_retained_vs_lite_full': 1.44, 'mean_layers': 32.0}, 'heldout_py_php_rb': {'rougeL': 0.215, 'codebleu': 0.268, 'saving_vs_lite_full': 0.022, 'saving_vs_base_full': 0.0, 'rougeL_retained_vs_lite_full': 1.496, 'mean_layers': 32.0}}
+lens_ctrl90 {'java_csn': {'rougeL': 0.063, 'codebleu': 0.092, 'saving_vs_lite_full': 0.164, 'saving_vs_base_full': 0.121, 'rougeL_retained_vs_lite_full': 0.441, 'mean_layers': 26.339}, 'dev_js_go': {'rougeL': 0.178, 'codebleu': 0.147, 'saving_vs_lite_full': 0.161, 'saving_vs_base_full': 0.184, 'rougeL_retained_vs_lite_full': 1.286, 'mean_layers': 24.806}, 'heldout_py_php_rb': {'rougeL': 0.185, 'codebleu': 0.243, 'saving_vs_lite_full': 0.196, 'saving_vs_base_full': 0.177, 'rougeL_retained_vs_lite_full': 1.291, 'mean_layers': 24.814}}
+lite_ctrl90 {'java_csn': {'rougeL': 0.148, 'codebleu': 0.117, 'saving_vs_lite_full': 0.254, 'saving_vs_base_full': 0.215, 'rougeL_retained_vs_lite_full': 1.035, 'mean_layers': 22.745}, 'dev_js_go': {'rougeL': 0.132, 'codebleu': 0.125, 'saving_vs_lite_full': 0.276, 'saving_vs_base_full': 0.296, 'rougeL_retained_vs_lite_full': 0.943, 'mean_layers': 21.179}, 'heldout_py_php_rb': {'rougeL': 0.133, 'codebleu': 0.226, 'saving_vs_lite_full': 0.298, 'saving_vs_base_full': 0.282, 'rougeL_retained_vs_lite_full': 0.919, 'mean_layers': 21.242}}
+lite_full {'java_csn': {'rougeL': 0.143, 'codebleu': 0.118, 'saving_vs_lite_full': 0.0, 'saving_vs_base_full': -0.051, 'rougeL_retained_vs_lite_full': 1.0, 'mean_layers': 32.0}, 'dev_js_go': {'rougeL': 0.141, 'codebleu': 0.127, 'saving_vs_lite_full': 0.0, 'saving_vs_base_full': 0.026, 'rougeL_retained_vs_lite_full': 1.0, 'mean_layers': 32.0}, 'heldout_py_php_rb': {'rougeL': 0.145, 'codebleu': 0.234, 'saving_vs_lite_full': 0.0, 'saving_vs_base_full': -0.023, 'rougeL_retained_vs_lite_full': 1.0, 'mean_layers': 32.0}}
+lite_gc {'java_csn': {'rougeL': 0.094, 'codebleu': 0.096, 'saving_vs_lite_full': 0.864, 'saving_vs_base_full': 0.857, 'rougeL_retained_vs_lite_full': 0.657, 'mean_layers': 4.535}, 'dev_js_go': {'rougeL': 0.077, 'codebleu': 0.102, 'saving_vs_lite_full': 0.752, 'saving_vs_base_full': 0.758, 'rougeL_retained_vs_lite_full': 0.548, 'mean_layers': 7.192}, 'heldout_py_php_rb': {'rougeL': 0.066, 'codebleu': 0.21, 'saving_vs_lite_full': 0.79, 'saving_vs_base_full': 0.786, 'rougeL_retained_vs_lite_full': 0.453, 'mean_layers': 6.547}}

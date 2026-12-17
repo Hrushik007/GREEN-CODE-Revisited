@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.artifacts_cache/
+models/
+models_train_once/
+figures/out/*.png
+figures/out/*.pdf
+tools/node/
+tools/jdk/
+tools/javatuples/
+tools/pylib/

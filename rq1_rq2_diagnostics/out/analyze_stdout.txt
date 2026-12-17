@@ -1,0 +1,285 @@
+{
+ "conf_tau_calibrated_on_java_xglue": {
+  "compute_matched": 0.1522731829573935,
+  "agree90": 0.7254786967418547
+ },
+ "simulator_validation": {
+  "java_xglue_T0.6": {
+   "generation_frac_L3": 0.9092604930046636,
+   "sim_frac_L3": 0.914,
+   "generation_mean_layers": 4.7929380413057965,
+   "sim_mean_layers": 4.7489333333333335
+  },
+  "java_xglue_T0.9": {
+   "generation_frac_L3": 0.8746169220519654,
+   "sim_frac_L3": 0.877,
+   "generation_mean_layers": 5.392938041305796,
+   "sim_mean_layers": 5.338933333333333
+  },
+  "javascript_csn_T0.6": {
+   "generation_frac_L3": 0.8844555278470491,
+   "sim_frac_L3": 0.8962,
+   "generation_mean_layers": 5.631199778331948,
+   "sim_mean_layers": 5.4632
+  },
+  "javascript_csn_T0.9": {
+   "generation_frac_L3": 0.8094260893357959,
+   "sim_frac_L3": 0.8312,
+   "generation_mean_layers": 7.602161570558862,
+   "sim_mean_layers": 7.248266666666667
+  },
+  "go_csn_T0.6": {
+   "generation_frac_L3": 0.9132436260623229,
+   "sim_frac_L3": 0.9234666666666667,
+   "generation_mean_layers": 5.091501416430595,
+   "sim_mean_layers": 4.913333333333333
+  },
+  "go_csn_T0.9": {
+   "generation_frac_L3": 0.8368087035358114,
+   "sim_frac_L3": 0.8652,
+   "generation_mean_layers": 6.782062905362996,
+   "sim_mean_layers": 6.2052
+  }
+ },
+ "gap_decomposition_token_acc": {
+  "javascript_csn": {
+   "agent_java_xglue": 0.48513333333333336,
+   "agent_target": 0.2858,
+   "full_java_xglue": 0.6703333333333333,
+   "full_java_csn": 0.42893333333333333,
+   "full_target": 0.416,
+   "agent_java_csn": 0.311,
+   "total_gap": 0.19933333333333336,
+   "dataset_shift_backbone": 0.2414,
+   "language_shift_backbone": 0.012933333333333352,
+   "exit_penalty_java_xglue": 0.18519999999999998,
+   "exit_penalty_java_csn": 0.11793333333333333,
+   "exit_penalty_target": 0.13019999999999998,
+   "exit_penalty_change_dataset": 0.06726666666666664,
+   "exit_penalty_change_language": -0.012266666666666648,
+   "base_full_target": 0.5249333333333334,
+   "forgetting_target": 0.10893333333333338,
+   "base_full_java_xglue": 0.6568,
+   "forgetting_java_xglue": -0.013533333333333286,
+   "relative_retention_agent_over_full": {
+    "java_xglue": 0.7237195425161611,
+    "java_csn": 0.7250543985079266,
+    "javascript_csn": 0.6870192307692308
+   }
+  },
+  "go_csn": {
+   "agent_java_xglue": 0.48513333333333336,
+   "agent_target": 0.1386,
+   "full_java_xglue": 0.6703333333333333,
+   "full_java_csn": 0.42893333333333333,
+   "full_target": 0.2388,
+   "agent_java_csn": 0.311,
+   "total_gap": 0.34653333333333336,
+   "dataset_shift_backbone": 0.2414,
+   "language_shift_backbone": 0.19013333333333332,
+   "exit_penalty_java_xglue": 0.18519999999999998,
+   "exit_penalty_java_csn": 0.11793333333333333,
+   "exit_penalty_target": 0.10020000000000001,
+   "exit_penalty_change_dataset": 0.06726666666666664,
+   "exit_penalty_change_language": 0.017733333333333323,
+   "base_full_target": 0.42433333333333334,
+   "forgetting_target": 0.18553333333333333,
+   "base_full_java_xglue": 0.6568,
+   "forgetting_java_xglue": -0.013533333333333286,
+   "relative_retention_agent_over_full": {
+    "java_xglue": 0.7237195425161611,
+    "java_csn": 0.7250543985079266,
+    "go_csn": 0.5804020100502513
+   }
+  }
+ }
+}
+
+=== java_xglue tokens=15000 ctx_mean=186 median=78
+ acc/layer    0.474 0.492 0.503 0.508 0.514 0.545 0.546 0.577 0.640 0.654 0.670
+ retention    0.71 0.73 0.75 0.76 0.77 0.81 0.81 0.86 0.96 0.98 1.00
+ base acc     0.000 0.002 0.002 0.008 0.004 0.007 0.018 0.021 0.283 0.566 0.657
+  agent_T0.6                             acc=0.480 [0.467,0.493] agree=0.568 layers=4.7 L3=0.91
+  agent_T0.8                             acc=0.482 [0.469,0.495] agree=0.571 layers=5.0 L3=0.89
+  agent_T0.9                             acc=0.485 [0.471,0.498] agree=0.576 layers=5.3 L3=0.88
+  agent_T0.92                            acc=0.487 [0.473,0.499] agree=0.579 layers=5.5 L3=0.87
+  fixed_L3                               acc=0.474 [0.460,0.488] agree=0.556 layers=4.0 L3=1.00
+  fixed_L13                              acc=0.545 [0.532,0.557] agree=0.657 layers=14.0 L3=0.00
+  fixed_L23                              acc=0.640 [0.629,0.652] agree=0.822 layers=24.0 L3=0.00
+  fixed_L27                              acc=0.654 [0.643,0.666] agree=0.889 layers=28.0 L3=0.00
+  full                                   acc=0.670 [0.658,0.682] agree=1.000 layers=32.0 L3=0.00
+  oracle_agree_final                     acc=0.670 [0.658,0.682] agree=1.000 layers=11.0 L3=0.56
+  oracle_correct                         acc=0.738 [0.727,0.750] agree=0.932 layers=15.0 L3=0.47
+  conf_compute_matched(tau=0.152)        acc=0.490 [0.478,0.503] agree=0.602 layers=5.3 L3=0.86
+  conf_agree90(tau=0.725)                acc=0.619 [0.607,0.630] agree=0.900 layers=15.5 L3=0.43
+  conf_agree90_own_lang(tau=0.725)       acc=0.619 [0.607,0.631] agree=0.900 layers=15.5 L3=0.43
+  AUC@L3 agent_vs_correct=0.597 conf_vs_correct=0.847 agent_vs_agree=0.575 conf_vs_agree=0.846 frac p_exit>0.9 @L3=0.877
+  agent L3 exits: {'frac_tokens': 0.877, 'acc_at_L3_given_exit': 0.48749524895477003, 'acc_final_on_same_tokens': 0.6785252755606234, 'harmful_exit_rate': 0.21961231470923603, 'exits_when_L3_disagrees_with_final': 0.43185100722158876}  corr(p_exit,conf)@L3= 0.186
+  token cats: {'punct': (0.31, 0.772, 0.891), 'keyword': (0.098, 0.599, 0.679), 'ident/lit': (0.592, 0.297, 0.553), 'whitespace': (0.0, 0, 0)}
+  java reweighted: {'acc_L3': 0.474, 'acc_final': 0.67, 'acc_agent': 0.485}
+  by ctx len: {'0-16': {'n': 1410, 'acc_final': 0.45602836879432623, 'acc_L3': 0.3432624113475177, 'acc_agent': 0.34397163120567376}, '16-32': {'n': 2070, 'acc_final': 0.614975845410628, 'acc_L3': 0.4826086956521739, 'acc_agent': 0.485024154589372}, '32-64': {'n': 3060, 'acc_final': 0.6823529411764706, 'acc_L3': 0.45555555555555555, 'acc_agent': 0.4571895424836601}, '64-128': {'n': 3030, 'acc_final': 0.7191419141914192, 'acc_L3': 0.5201320132013202, 'acc_agent': 0.5247524752475248}, '128-256': {'n': 2370, 'acc_final': 0.7662447257383966, 'acc_L3': 0.5594936708860759, 'acc_agent': 0.5713080168776371}, '256-10000': {'n': 3060, 'acc_final': 0.6718954248366014, 'acc_L3': 0.43366013071895426, 'acc_agent': 0.4722222222222222}}
+
+=== java_csn tokens=15000 ctx_mean=19 median=16
+ acc/layer    0.309 0.322 0.331 0.341 0.355 0.369 0.376 0.389 0.436 0.449 0.429
+ retention    0.72 0.75 0.77 0.79 0.83 0.86 0.88 0.91 1.02 1.05 1.00
+ base acc     0.002 0.002 0.002 0.002 0.005 0.007 0.010 0.044 0.123 0.249 0.410
+  agent_T0.6                             acc=0.309 [0.301,0.318] agree=0.479 layers=4.2 L3=0.99
+  agent_T0.8                             acc=0.310 [0.302,0.318] agree=0.481 layers=4.3 L3=0.97
+  agent_T0.9                             acc=0.311 [0.302,0.319] agree=0.484 layers=4.5 L3=0.96
+  agent_T0.92                            acc=0.311 [0.303,0.320] agree=0.485 layers=4.6 L3=0.96
+  fixed_L3                               acc=0.309 [0.300,0.317] agree=0.476 layers=4.0 L3=1.00
+  fixed_L13                              acc=0.369 [0.359,0.378] agree=0.596 layers=14.0 L3=0.00
+  fixed_L23                              acc=0.436 [0.428,0.444] agree=0.725 layers=24.0 L3=0.00
+  fixed_L27                              acc=0.449 [0.441,0.458] agree=0.800 layers=28.0 L3=0.00
+  full                                   acc=0.429 [0.420,0.438] agree=1.000 layers=32.0 L3=0.00
+  oracle_agree_final                     acc=0.429 [0.421,0.437] agree=1.000 layers=12.6 L3=0.48
+  oracle_correct                         acc=0.524 [0.516,0.533] agree=0.905 layers=19.6 L3=0.31
+  conf_compute_matched(tau=0.152)        acc=0.321 [0.312,0.329] agree=0.515 layers=5.2 L3=0.88
+  conf_agree90(tau=0.725)                acc=0.380 [0.371,0.388] agree=0.865 layers=19.1 L3=0.21
+  conf_agree90_own_lang(tau=0.780)       acc=0.385 [0.376,0.394] agree=0.900 layers=20.9 L3=0.17
+  AUC@L3 agent_vs_correct=0.643 conf_vs_correct=0.731 agent_vs_agree=0.588 conf_vs_agree=0.730 frac p_exit>0.9 @L3=0.964
+  agent L3 exits: {'frac_tokens': 0.9635333333333334, 'acc_at_L3_given_exit': 0.3139140662838165, 'acc_final_on_same_tokens': 0.4329896907216495, 'harmful_exit_rate': 0.16031273783989483, 'exits_when_L3_disagrees_with_final': 0.5189234069051408}  corr(p_exit,conf)@L3= 0.138
+  token cats: {'punct': (0.343, 0.557, 0.685), 'keyword': (0.11, 0.098, 0.368), 'ident/lit': (0.547, 0.195, 0.28), 'whitespace': (0.0, 0, 1.0)}
+  java reweighted: {'acc_L3': 0.493, 'acc_final': 0.683, 'acc_agent': 0.504}
+  by ctx len: {'0-16': {'n': 6735, 'acc_final': 0.41677802524127694, 'acc_L3': 0.31403118040089084, 'acc_agent': 0.31432813659985154}, '16-32': {'n': 7035, 'acc_final': 0.43013503909026296, 'acc_L3': 0.2986496090973703, 'acc_agent': 0.3003553660270078}, '32-64': {'n': 1095, 'acc_final': 0.4703196347031963, 'acc_L3': 0.3242009132420091, 'acc_agent': 0.33972602739726027}, '64-128': {'n': 120, 'acc_final': 0.6166666666666667, 'acc_L3': 0.4083333333333333, 'acc_agent': 0.44166666666666665}}
+
+=== javascript_csn tokens=15000 ctx_mean=55 median=29
+ acc/layer    0.274 0.281 0.280 0.292 0.297 0.319 0.329 0.359 0.392 0.409 0.416
+ retention    0.66 0.67 0.67 0.70 0.71 0.77 0.79 0.86 0.94 0.98 1.00
+ base acc     0.003 0.004 0.004 0.006 0.012 0.016 0.030 0.068 0.223 0.420 0.525
+  agent_T0.6                             acc=0.277 [0.268,0.286] agree=0.466 layers=5.5 L3=0.90
+  agent_T0.8                             acc=0.281 [0.272,0.291] agree=0.484 layers=6.3 L3=0.86
+  agent_T0.9                             acc=0.286 [0.276,0.295] agree=0.508 layers=7.2 L3=0.83
+  agent_T0.92                            acc=0.287 [0.277,0.297] agree=0.516 layers=7.6 L3=0.82
+  fixed_L3                               acc=0.274 [0.264,0.284] agree=0.445 layers=4.0 L3=1.00
+  fixed_L13                              acc=0.319 [0.309,0.328] agree=0.540 layers=14.0 L3=0.00
+  fixed_L23                              acc=0.392 [0.380,0.404] agree=0.740 layers=24.0 L3=0.00
+  fixed_L27                              acc=0.409 [0.398,0.422] agree=0.834 layers=28.0 L3=0.00
+  full                                   acc=0.416 [0.404,0.428] agree=1.000 layers=32.0 L3=0.00
+  oracle_agree_final                     acc=0.416 [0.404,0.428] agree=1.000 layers=13.1 L3=0.45
+  oracle_correct                         acc=0.501 [0.488,0.515] agree=0.915 layers=21.1 L3=0.27
+  conf_compute_matched(tau=0.152)        acc=0.283 [0.274,0.292] agree=0.495 layers=5.9 L3=0.81
+  conf_agree90(tau=0.725)                acc=0.386 [0.374,0.396] agree=0.900 layers=20.2 L3=0.24
+  conf_agree90_own_lang(tau=0.728)       acc=0.386 [0.375,0.397] agree=0.901 layers=20.3 L3=0.23
+  AUC@L3 agent_vs_correct=0.603 conf_vs_correct=0.785 agent_vs_agree=0.571 conf_vs_agree=0.793 frac p_exit>0.9 @L3=0.831
+  agent L3 exits: {'frac_tokens': 0.8312, 'acc_at_L3_given_exit': 0.2970003208213025, 'acc_final_on_same_tokens': 0.4453801732435034, 'harmful_exit_rate': 0.1802213666987488, 'exits_when_L3_disagrees_with_final': 0.53055822906641}  corr(p_exit,conf)@L3= 0.266
+  token cats: {'punct': (0.448, 0.443, 0.567), 'keyword': (0.094, 0.125, 0.24), 'ident/lit': (0.457, 0.139, 0.304), 'whitespace': (0.002, 0.031, 0.438)}
+  java reweighted: {'acc_L3': 0.537, 'acc_final': 0.715, 'acc_agent': 0.548}
+  by ctx len: {'0-16': {'n': 3405, 'acc_final': 0.35976505139500736, 'acc_L3': 0.2646108663729809, 'acc_agent': 0.2725403817914831}, '16-32': {'n': 4815, 'acc_final': 0.40415368639667704, 'acc_L3': 0.2882658359293873, 'acc_agent': 0.2949117341640706}, '32-64': {'n': 3795, 'acc_final': 0.435836627140975, 'acc_L3': 0.2761528326745718, 'acc_agent': 0.2914361001317523}, '64-128': {'n': 2010, 'acc_final': 0.49850746268656715, 'acc_L3': 0.2681592039800995, 'acc_agent': 0.2945273631840796}, '128-256': {'n': 615, 'acc_final': 0.4894308943089431, 'acc_L3': 0.26991869918699185, 'acc_agent': 0.28780487804878047}, '256-10000': {'n': 360, 'acc_final': 0.3111111111111111, 'acc_L3': 0.175, 'acc_agent': 0.17777777777777778}}
+
+=== go_csn tokens=15000 ctx_mean=42 median=23
+ acc/layer    0.130 0.142 0.145 0.148 0.157 0.168 0.173 0.186 0.215 0.229 0.239
+ retention    0.55 0.59 0.61 0.62 0.66 0.70 0.73 0.78 0.90 0.96 1.00
+ base acc     0.011 0.013 0.004 0.006 0.013 0.015 0.022 0.058 0.164 0.323 0.424
+  agent_T0.6                             acc=0.134 [0.128,0.140] agree=0.374 layers=4.9 L3=0.92
+  agent_T0.8                             acc=0.136 [0.130,0.143] agree=0.383 layers=5.5 L3=0.89
+  agent_T0.9                             acc=0.139 [0.132,0.145] agree=0.398 layers=6.2 L3=0.87
+  agent_T0.92                            acc=0.139 [0.133,0.145] agree=0.405 layers=6.4 L3=0.86
+  fixed_L3                               acc=0.130 [0.125,0.136] agree=0.363 layers=4.0 L3=1.00
+  fixed_L13                              acc=0.168 [0.161,0.175] agree=0.471 layers=14.0 L3=0.00
+  fixed_L23                              acc=0.215 [0.206,0.224] agree=0.676 layers=24.0 L3=0.00
+  fixed_L27                              acc=0.229 [0.220,0.238] agree=0.801 layers=28.0 L3=0.00
+  full                                   acc=0.239 [0.229,0.248] agree=1.000 layers=32.0 L3=0.00
+  oracle_agree_final                     acc=0.239 [0.230,0.248] agree=1.000 layers=14.5 L3=0.36
+  oracle_correct                         acc=0.316 [0.307,0.326] agree=0.922 layers=25.6 L3=0.13
+  conf_compute_matched(tau=0.152)        acc=0.142 [0.135,0.148] agree=0.427 layers=6.4 L3=0.76
+  conf_agree90(tau=0.725)                acc=0.220 [0.212,0.228] agree=0.902 layers=23.5 L3=0.14
+  conf_agree90_own_lang(tau=0.723)       acc=0.220 [0.212,0.228] agree=0.901 layers=23.4 L3=0.14
+  AUC@L3 agent_vs_correct=0.625 conf_vs_correct=0.681 agent_vs_agree=0.542 conf_vs_agree=0.728 frac p_exit>0.9 @L3=0.865
+  agent L3 exits: {'frac_tokens': 0.8652, 'acc_at_L3_given_exit': 0.13877330867622129, 'acc_final_on_same_tokens': 0.2459546925566343, 'harmful_exit_rate': 0.14347357065803668, 'exits_when_L3_disagrees_with_final': 0.6262906457081214}  corr(p_exit,conf)@L3= 0.246
+  token cats: {'punct': (0.411, 0.24, 0.335), 'keyword': (0.076, 0.083, 0.147), 'ident/lit': (0.445, 0.057, 0.201), 'whitespace': (0.068, 0, 0.005)}
+  java reweighted: {'acc_L3': 0.495, 'acc_final': 0.664, 'acc_agent': 0.505}
+  by ctx len: {'0-16': {'n': 5010, 'acc_final': 0.19081836327345308, 'acc_L3': 0.12754491017964073, 'acc_agent': 0.12974051896207583}, '16-32': {'n': 4185, 'acc_final': 0.221505376344086, 'acc_L3': 0.13763440860215054, 'acc_agent': 0.14217443249701314}, '32-64': {'n': 3360, 'acc_final': 0.2654761904761905, 'acc_L3': 0.1288690476190476, 'acc_agent': 0.14136904761904762}, '64-128': {'n': 1695, 'acc_final': 0.31504424778761064, 'acc_L3': 0.12861356932153392, 'acc_agent': 0.14749262536873156}, '128-256': {'n': 510, 'acc_final': 0.34509803921568627, 'acc_L3': 0.1, 'acc_agent': 0.13137254901960785}, '256-10000': {'n': 240, 'acc_final': 0.4041666666666667, 'acc_L3': 0.15416666666666667, 'acc_agent': 0.175}}
+
+shift: {
+ "java_xglue_vs_java_csn": {
+  "3": {
+   "domain_clf_acc": 0.9977503746251406,
+   "norm_mean_shift": 0.3700255751609802,
+   "norm_mean_shift_agent_proj": 0.18537193536758423,
+   "mean_norm_src": 21.613269805908203,
+   "mean_norm_tgt": 20.42043685913086
+  },
+  "9": {
+   "domain_clf_acc": 0.9980004371407695,
+   "norm_mean_shift": 0.37372198700904846,
+   "norm_mean_shift_agent_proj": 0.22548241913318634,
+   "mean_norm_src": 41.52219009399414,
+   "mean_norm_tgt": 39.57188034057617
+  },
+  "15": {
+   "domain_clf_acc": 0.9947496244375937,
+   "norm_mean_shift": 0.36655768752098083,
+   "norm_mean_shift_agent_proj": 0.3064713478088379,
+   "mean_norm_src": 57.57532501220703,
+   "mean_norm_tgt": 54.31227493286133
+  },
+  "27": {
+   "domain_clf_acc": 0.9967499371094647,
+   "norm_mean_shift": 0.41324636340141296,
+   "norm_mean_shift_agent_proj": 0.35846132040023804,
+   "mean_norm_src": 119.43656921386719,
+   "mean_norm_tgt": 114.038330078125
+  }
+ },
+ "java_xglue_vs_javascript_csn": {
+  "3": {
+   "domain_clf_acc": 0.9925003739690544,
+   "norm_mean_shift": 0.3064481019973755,
+   "norm_mean_shift_agent_proj": 0.14670208096504211,
+   "mean_norm_src": 21.70823860168457,
+   "mean_norm_tgt": 19.69727325439453
+  },
+  "9": {
+   "domain_clf_acc": 0.9920006238441169,
+   "norm_mean_shift": 0.29800179600715637,
+   "norm_mean_shift_agent_proj": 0.16343021392822266,
+   "mean_norm_src": 41.584468841552734,
+   "mean_norm_tgt": 39.08154296875
+  },
+  "15": {
+   "domain_clf_acc": 0.9902501862347145,
+   "norm_mean_shift": 0.2932233214378357,
+   "norm_mean_shift_agent_proj": 0.18985681235790253,
+   "mean_norm_src": 57.47474670410156,
+   "mean_norm_tgt": 53.154693603515625
+  },
+  "27": {
+   "domain_clf_acc": 0.9900003111722459,
+   "norm_mean_shift": 0.36331406235694885,
+   "norm_mean_shift_agent_proj": 0.2796837389469147,
+   "mean_norm_src": 119.59645080566406,
+   "mean_norm_tgt": 127.67694091796875
+  }
+ },
+ "java_xglue_vs_go_csn": {
+  "3": {
+   "domain_clf_acc": 0.9985001872657069,
+   "norm_mean_shift": 0.33235546946525574,
+   "norm_mean_shift_agent_proj": 0.15231527388095856,
+   "mean_norm_src": 21.650720596313477,
+   "mean_norm_tgt": 19.203157424926758
+  },
+  "9": {
+   "domain_clf_acc": 0.9974999372031914,
+   "norm_mean_shift": 0.3395402729511261,
+   "norm_mean_shift_agent_proj": 0.16644684970378876,
+   "mean_norm_src": 41.44561004638672,
+   "mean_norm_tgt": 38.25263214111328
+  },
+  "15": {
+   "domain_clf_acc": 0.9970001870782538,
+   "norm_mean_shift": 0.3348856270313263,
+   "norm_mean_shift_agent_proj": 0.2235966920852661,
+   "mean_norm_src": 57.527496337890625,
+   "mean_norm_tgt": 51.65032958984375
+  },
+  "27": {
+   "domain_clf_acc": 0.9987500623281758,
+   "norm_mean_shift": 0.48062118887901306,
+   "norm_mean_shift_agent_proj": 0.4441975951194763,
+   "mean_norm_src": 119.29466247558594,
+   "mean_norm_tgt": 129.04408264160156
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "summary": {
+  "java": {
+   "full": {
+    "rougeL": 0.331744234923144,
+    "energy": 279005.2939999774,
+    "energy_saving_pct": 0.0,
+    "rougeL_retention": 1.0
+   },
+   "gc": {
+    "rougeL": 0.2368870262735205,
+    "energy": 71278.64281014906,
+    "energy_saving_pct": 74.45258411112627,
+    "rougeL_retention": 0.7140652386269823
+   },
+   "conf 0.5": {
+    "rougeL": 0.26828248811731803,
+    "energy": 120819.6949649422,
+    "energy_saving_pct": 56.69627151771823,
+    "rougeL_retention": 0.8087027893023423
+   },
+   "conf 0.725": {
+    "rougeL": 0.2965623728395795,
+    "energy": 163728.540000014,
+    "energy_saving_pct": 41.31704898759833,
+    "rougeL_retention": 0.8939488365435645
+   }
+  },
+  "javascript": {
+   "full": {
+    "rougeL": 0.17291808437520564,
+    "energy": 132931.21960565384,
+    "energy_saving_pct": 0.0,
+    "rougeL_retention": 1.0
+   },
+   "gc": {
+    "rougeL": 0.10014071356919688,
+    "energy": 43402.23502882302,
+    "energy_saving_pct": 67.34985569411187,
+    "rougeL_retention": 0.5791222701259339
+   },
+   "conf 0.5": {
+    "rougeL": 0.12739675288591767,
+    "energy": 69896.31536594391,
+    "energy_saving_pct": 47.419187476580504,
+    "rougeL_retention": 0.7367462654136644
+   },
+   "conf 0.725": {
+    "rougeL": 0.15226077006069322,
+    "energy": 96205.97634521658,
+    "energy_saving_pct": 27.627252175511718,
+    "rougeL_retention": 0.8805369930556873
+   }
+  },
+  "go": {
+   "full": {
+    "rougeL": 0.10893224340588945,
+    "energy": 112746.77609186275,
+    "energy_saving_pct": 0.0,
+    "rougeL_retention": 1.0
+   },
+   "gc": {
+    "rougeL": 0.06096763548628871,
+    "energy": 35615.603126509784,
+    "energy_saving_pct": 68.41097868954475,
+    "rougeL_retention": 0.5596840162294178
+   },
+   "conf 0.5": {
+    "rougeL": 0.0789047446834214,
+    "energy": 68408.42894333304,
+    "energy_saving_pct": 39.32560086011162,
+    "rougeL_retention": 0.7243470088963154
+   },
+   "conf 0.725": {
+    "rougeL": 0.09636770435446942,
+    "energy": 90775.13893949937,
+    "energy_saving_pct": 19.487596820029275,
+    "rougeL_retention": 0.8846573001842656
+   }
+  },
+  "java_csn": {
+   "full": {
+    "rougeL": 0.14360723497836472,
+    "energy": 100024.57599998266,
+    "energy_saving_pct": 0.0,
+    "rougeL_retention": 1.0
+   },
+   "gc0.6": {
+    "rougeL": 0.0891805527153928,
+    "energy": 22268.92803583425,
+    "energy_saving_pct": 77.73654343124822,
+    "rougeL_retention": 0.6210032017455692
+   },
+   "gc": {
+    "rougeL": 0.09398797434438308,
+    "energy": 23553.12273553097,
+    "energy_saving_pct": 76.45266425769697,
+    "rougeL_retention": 0.6544793816171095
+   }
+  }
+ },
+ "base_rougeL": {
+  "java_csn": 0.0720857214224142
+ }
+}

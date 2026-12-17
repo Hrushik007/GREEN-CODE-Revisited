@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the paper and this artifact."
+title: "GREEN-CODE Revisited: Replication and Negative Results for Energy-Aware Early Exit in Code Completion (replication package)"
+type: software
+license: MIT
+authors:
+  - family-names: "Hegde"
+    given-names: "Hrushik M"
+    orcid: "https://orcid.org/0009-0005-9958-4791"
+  - family-names: "Somangali"
+    given-names: "Harshini"
+    orcid: "https://orcid.org/0009-0004-2910-269X"
+  - family-names: "Das"
+    given-names: "Bhaskarjyoti"
+    orcid: "https://orcid.org/0000-0003-1225-9354"
+doi: "10.57967/hf/12533"
+url: "https://huggingface.co/datasets/Hrushik-Hegde/GREEN-CODE-Revisited-data"
+repository-code: "https://github.com/Hrushik007/GREEN-CODE-Revisited"
+keywords: [replication, negative results, early exit, energy efficiency, code completion, large language models]
+preferred-citation:
+  type: conference-paper
+  title: "GREEN-CODE Revisited: Replication and Negative Results for Energy-Aware Early Exit in Code Completion"
+  authors:
+    - family-names: "Hegde"
+      given-names: "Hrushik M"
+    - family-names: "Somangali"
+      given-names: "Harshini"
+    - family-names: "Das"
+      given-names: "Bhaskarjyoti"
+  conference:
+    name: "IEEE/ACM International Conference on Program Comprehension (ICPC 2027), RENE track"
+  year: 2027
